@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <title>Document</title>
+</head>
+<body>
+    <img src="https://student.saylaniwelfare.com/assets/logo.6lrMPvRL.png" alt="">
+    <h5>Student Portal</h5>
+    <!-- form  -->
+     <div class="center-container">
+        <nav>
+          <a href="../index.html">
+             <button>
+             login
+           </button>
+          </a>
+          
+          <a href="#">
+             <button class="active">
+             Create Password
+           </button>
+           </a>
+        </nav>
+          
+     <form class="mb-3 mt-3" onsubmit="saveFunc(event)">
+  <div class="mb-3">
+    <label><strong>Create a Password</strong></label>
+    <p class="mb-0">Kindly provide the CNIC number and DOB used during SMIT course registration.</p>
+    <label class="form-label">CNIC *</label>
+    <input type="number" class="form-control" id="cnic-input" aria-describedby="emailHelp" required minlength="13" maxlength="13">
+  </div>
+
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">DOB *</label>
+    <input type="date" class="form-control" id="exampleInputPassword1" required>
+  </div>
+
+  <div class="mb-3">
+    <label class="form-label">Password *</label>
+    <input type="password" class="form-control generated" id="password-input1" required minlength="8" maxlength="10">
+  </div>
+
+  <button style="width: 100% !important;" class="btn btn-primary" type="submit">
+    Create a Password
+  </button>
+</form>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+     <script src="../app.js"></script>
+</body>
+</html>

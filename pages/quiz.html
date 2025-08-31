@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./attendance.css">
+  <link rel="stylesheet" href="./payment.css">
+  <title>Responsive Sidebar</title>
+   <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- top nav for profile  -->
+   <nav class="top-nav fixed-top">
+    <a href=""><img src="https://res.cloudinary.com/saylani-welfare/image/upload/v1736165835/SMIT/Students/4130491598539.jpg" alt=""></a>
+    <a href=""><i class="far fa-bell"></i></a>
+   </nav>
+  <!-- bottom navbar for mobiles  -->
+   <nav class="fixed-bottom">
+    <a href="./dashboard.html" ><i class="fas fa-house"></i></a>
+    <a href="./courses.html"><i class="fas fa-book-open"></i></a>
+    <a href="./attendance.html"><i class="fas fa-box"></i></a>
+    <a href="./payment.html"><i class="fas fa-graduation-cap"></i></a>
+    <a href="./assignment.html"><i class="fas fa-book"></i></a>
+    <a href="#" class="active"><i class="fas fa-book"></i></a>
+   </nav>
+  <div class="sidebar fixed-top p-3">
+    <div class="logo p-4">
+      <img src="https://student.saylaniwelfare.com/assets/logo.6lrMPvRL.png" alt="">
+    </div>
+   <div class="links">
+    <a href="./dashboard.html"><img src="../assets/icons/dashboard.png" style="width: 18px;height: auto;" alt="">&nbsp; Dashboard</a>
+    <a href="./courses.html"><img src="../assets/icons/homework.png" alt="" style="width: 18px;height: auto;">&nbsp; Courses</a>
+    <a href="./attendance.html"><img src="../assets/icons/calendar.png" alt="" style="width: 18px;height: auto;">&nbsp; Attendance</a>
+    <a href="./payment.html"><img src="../assets/icons/wallet.png" alt="" style="width: 18px;height: auto;">&nbsp; Payment</a>
+    <a href="./assignment.html"><img src="../assets/icons/assignment.png" alt="" style="width: 18px;height: auto;">&nbsp; Assignment</a>
+    <a href="#" class="active"><img src="../assets/icons/check (1).png" alt="" style="width: 18px;height: auto;">&nbsp; Quiz</a>
+   </div>
+    <div class="fixed-bottom">
+      Muhammad Sa..
+      <img src="https://res.cloudinary.com/saylani-welfare/image/upload/v1736165835/SMIT/Students/4130491598539.jpg" alt="">
+    </div>
+  </div>
+  <aside class="container1">
+   <div class="section-1">
+    <div class="d-flex py-4 pe-2 heading-div" style="justify-content: space-between;flex-wrap: wrap;" >
+         <h3>Quizzes</h3>
+         <div class="dropdown">
+  <button class="btn  dropdown-toggle px-3" type="button" data-bs-toggle="dropdown" aria-expanded="false" >
+    Web and Mobile App Development
+  </button>
+  <ul class="dropdown-menu">
+    <li><a class="dropdown-item" href="#">Web and Mobile App Development</a></li>
+  </ul>
+</div>
+       </div>
+
+       <div class="card">
+  <div class="card-header" style="background-color: #f5f5f580 !important;padding: 12px 16px;">
+    <h5 style="color: #0a0a0a;font-size: 1.1rem;font-weight: 400;">⚠️ Important Information</h5>
+    <ul style="color: #737373;font-size: 0.9rem;">
+        <li>Once started, quizzes must be completed in one session</li>
+        <li>Switching tabs or leaving the window will be recorded</li>
+        <li>Ensure you have a stable internet connection</li>
+        <li>The quiz will open in fullscreen mode</li>
+    </ul>
+  </div>
+
+</div>
+<!-- table for mobiles  -->
+ <div class="card my-3 table-small">
+  <div class="card-body">
+   <div class="d-flex">
+    <div style="width: 49% !important;">
+  <h4>HTML Quiz</h4>
+
+    <p>Questions
+      <br>
+      <span class="text-center">40</span>
+    </p>
+    <p>Score
+      <br>
+      <span class="text-center">40</span>
+    </p>
+    
+    
+    </div>
+    <div style="width: 49% !important;display: flex;flex-direction: column;">
+<button type="button" class="btn btn-outline-success" style="align-self: flex-end !important;border-radius: 0.5rem !important;background-color: #edfdf3;color: #126832;">Passed</button>
+    
+    <p>Percentage
+      <br>
+      <span class="text-center">
+        90%
+      </span>
+    </p>
+    <p>Attempt
+      <br>
+      <span class="text-center">
+        2/3
+      </span>
+    </p>
+   
+    </div>
+   </div>
+ <button type="button" disabled class="btn btn-primary" style="width: 100% !important; border-radius: 0.5rem !important;border: none;">Completed</button>
+  </div>
+</div>
+<!-- end  -->
+
+       <table class="table my-5 big-table" style="border-radius: 1rem !important;border: 1px solid #737373;">
+  <tdead>
+    <tr style="color: #737373 !important;" >
+      <td style=" border-top-left-radius: 0.5rem !important;color: #737373;" scope="col">Module</td>
+      <td style="color: #737373 !important;" scope="col">Title</td>
+      <td style="color: #737373 !important;"  scope="col">Questions</td>
+      <td style="color: #737373 !important;"  scope="col">Attempts</td>
+      <td style="color: #737373 !important;"  scope="col">Score</td>
+      <td style="color: #737373 !important;"  scope="col">Percentage</td>
+      <td style="color: #737373 !important;"  scope="col">Status</td>
+       <td style="border-top-right-radius:0.5rem ;color: #737373;" scope="col">Action</td>
+      
+
+    </tr>
+  </tdead>
+  <tbody>
+    <tr>
+      <td scope="row">Web Designing Module</td>
+      <td>HTML Quiz</td>
+      <td>40</td>
+      <td>2 / 3</td>
+      <td>90%</td>
+      <td>	36</td>
+      <td><button type="button" class="btn btn-outline-success" style="border-radius: 0.5rem !important;background-color: #edfdf3;color: #126832;font-size: 0.9rem;padding:0.1rem 0.2rem ;"> Passed</button></td>
+      <td><button type="button" class="btn btn-primary fw-bold" disabled style="border-radius: 0.5rem  !important; border: none;font-size: 0.8rem;">Completed</button></td>
+    </tr>
+  </tbody>
+</table>
+<p class=" text-center" style="color: #737373;">Contact your instructor if you have any issues in accessing your quiz</p>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+</body>
+</html>

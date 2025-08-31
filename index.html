@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <title>Document</title>
+</head>
+<body>
+    <img src="https://student.saylaniwelfare.com/assets/logo.6lrMPvRL.png" alt="">
+    <h5>Student Portal</h5>
+    <!-- form  -->
+     <div class="center-container">
+        <nav>
+          <a href="#" >
+             <button class="active">
+             login
+           </button>
+          </a>
+          
+          <a href="./pages/index2.html">
+             <button>
+             Create Password
+           </button>
+           </a>
+        </nav>
+  <form class="mb-3 mt-3" onsubmit="checkFunc(event)">
+  <div class="mb-3">
+    <label><strong>Login</strong></label>
+    <p>Kindly provide the CNIC number and password used during SMIT course registration.</p>
+    <label for="exampleInputCNIC1" class="form-label">CNIC *</label>
+    <input type="number" class="form-control" id="exampleInputCNIC1" aria-describedby="emailHelp" required minlength="13" maxlength="13">
+  </div>
+
+  <div class="mb-3">
+    <label for="exampleInputPassword1" class="form-label">Password</label>
+    <input type="password" class="form-control entered-password" id="exampleInputPassword1" required minlength="8" maxlength="8">
+  </div>
+  <p id="result" style="color: red;"></p>
+
+  <button style="width: 100% !important;" class="btn btn-primary" type="submit">
+    Login
+  </button>
+</form>
+
+
+
+
+
+
+    
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <script src="./app.js"></script>
+</body>
+</html>

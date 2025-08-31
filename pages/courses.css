@@ -1,0 +1,20 @@
+@import url(./dashboard.css);
+.section-1{
+    width: 100% !important;
+}
+@media(max-width:768px){
+    .web-course{
+        width: 100% !important;
+        display: block;
+        margin: auto;
+    }
+    .container1{
+        margin-top: 2rem;
+    }
+ 
+}
+@media(max-width:450px){
+    .py-4,.pe-2{
+        flex-direction: column;
+    }
+}

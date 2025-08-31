@@ -1,0 +1,17 @@
+.table-small{
+    display: none !important;
+}
+td{
+    border-color: rgb(233, 233, 233) !important;
+    font-size: 0.9rem;
+    padding: 0.9rem !important;
+
+}
+@media(max-width:768px){
+    .table-small{
+        display: block !important;
+    }
+    .big-table{
+        display: none;
+    }
+}

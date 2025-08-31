@@ -1,0 +1,29 @@
+@import url(./dashboard.css);
+.section-1{
+    width: 100% !important;
+}
+body{
+    overflow-x: hidden;
+}
+@media(max-width:300px){
+    button.dropdown-toggle{
+        display: none;
+    }
+    
+}
+@media(max-width:1024px){
+   .heading-div{
+    margin-top: 2.5rem !important;
+   }
+    
+}
+@media (max-width:640px){
+    #six40px{
+        display: none !important;
+    }
+}
+@media (max-width:272px){
+    #two40px{
+        display: none !important;
+    }
+}
